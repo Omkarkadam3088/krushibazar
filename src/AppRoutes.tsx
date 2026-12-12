@@ -13,6 +13,7 @@ import MarketPrices from "./pages/MarketPrices";
 import Orders from "./pages/Orders";
 import BuyerEnquiries from "./pages/BuyerEnquiries";
 import ComingSoon from "./pages/ComingSoon";
+import FarmerProfile from "./pages/FarmerProfile";
 
 type AuthMode = "login" | "register";
 
@@ -40,6 +41,7 @@ export default function AppRoutes() {
         <Route path="/market-prices" element={<MarketPrices />} />
         <Route path="/orders" element={<Orders />} />
         <Route path="/buyer-enquiries" element={<BuyerEnquiries />} />
+        <Route path="/farmer-profile" element={<FarmerProfile />} />
 
         <Route
           path="/buyer"
