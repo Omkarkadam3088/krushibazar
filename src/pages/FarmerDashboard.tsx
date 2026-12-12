@@ -102,6 +102,10 @@ export default function FarmerDashboard() {
       navigate("/orders");
       return;
     }
+    if (item === "Buyer Enquiries") {
+  navigate("/buyer-enquiries");
+  return;
+}
 
     setActiveMenu(item);
   };

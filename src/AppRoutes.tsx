@@ -11,6 +11,7 @@ import AuthPage from "./pages/AuthPage";
 import FarmerDashboard from "./pages/FarmerDashboard";
 import MarketPrices from "./pages/MarketPrices";
 import Orders from "./pages/Orders";
+import BuyerEnquiries from "./pages/BuyerEnquiries";
 import ComingSoon from "./pages/ComingSoon";
 
 type AuthMode = "login" | "register";
@@ -32,31 +33,13 @@ export default function AppRoutes() {
     <BrowserRouter>
       <Routes>
         <Route path="/" element={<App />} />
+        <Route path="/login" element={<AuthRoute mode="login" />} />
+        <Route path="/register" element={<AuthRoute mode="register" />} />
 
-        <Route
-          path="/login"
-          element={<AuthRoute mode="login" />}
-        />
-
-        <Route
-          path="/register"
-          element={<AuthRoute mode="register" />}
-        />
-
-        <Route
-          path="/farmer"
-          element={<FarmerDashboard />}
-        />
-
-        <Route
-          path="/market-prices"
-          element={<MarketPrices />}
-        />
-
-        <Route
-          path="/orders"
-          element={<Orders />}
-        />
+        <Route path="/farmer" element={<FarmerDashboard />} />
+        <Route path="/market-prices" element={<MarketPrices />} />
+        <Route path="/orders" element={<Orders />} />
+        <Route path="/buyer-enquiries" element={<BuyerEnquiries />} />
 
         <Route
           path="/buyer"
