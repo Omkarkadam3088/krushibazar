@@ -89,11 +89,17 @@ export default function FarmerDashboard() {
     window.setTimeout(() => setSuccessMessage(""), 3500);
   };
 
+  // Sidebar navigation
   const handleMenuClick = (item: string) => {
     setMobileMenu(false);
 
     if (item === "Market Prices") {
       navigate("/market-prices");
+      return;
+    }
+
+    if (item === "Orders") {
+      navigate("/orders");
       return;
     }
 
